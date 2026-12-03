@@ -1,0 +1,6 @@
+current_amps,voltage,one_way_run_ft,sizing_rule,required_awg
+30,12,25,Voltage drop <= 3%,3
+30,12,25,Ampacity only,8
+
+
+
